@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY TO-DO LIST</title>
+  <script type="module" crossorigin src="./assets/main-CascDK-i.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-Gab8_2Vf.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mis Tareas</h1>
+            <p class="subtitle">Organiza tus tareas</p>
+        </header>
+        
+        <div class="main-section">
+            <div class="form-section">
+                <h2>Agregar Nueva Tarea</h2>
+                <form id="taskForm">
+                    <div class="form-group">
+                        <label for="subjectInput">Materia:</label>
+                        <input type="text" id="subjectInput" placeholder="Ej: Matemáticas, Historia..." required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="activityInput">Actividad o Tarea:</label>
+                        <input type="text" id="activityInput" placeholder="Ej: Resolver ejercicios 1-10..." required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="dueDateInput">Fecha de Entrega:</label>
+                        <input type="date" id="dueDateInput" required>
+                    </div>
+                    
+                    <button type="button" id="addTaskButton">Agregar Tarea</button>
+                </form>
+            </div>
+            
+            <div class="task-list-section">
+                <h2>Lista de Tareas</h2>
+                <div id="taskTableContainer">
+                    <table id="taskTable">
+                        <thead>
+                            <tr>
+                                <th>N.º</th>
+                                <th>Materia</th>
+                                <th>Actividad</th>
+                                <th>Fecha de Entrega</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="taskTableBody">
+                            <!-- Las tareas se agregarán aquí -->
+                        </tbody>
+                    </table>
+                </div>
+                <div class="task-stats">
+                    <p>Tareas totales: <span id="totalTasks">0</span></p>
+                    <p>Tareas pendientes: <span id="pendingTasks">0</span></p>
+                    <p>Tareas completadas: <span id="completedTasks">0</span></p>
+                </div>
+            </div>
+            
+            <div class="instructions">
+                <h3>Instrucciones</h3>
+                <ul>
+                    <li>Completa todos los campos del formulario para agregar una tarea</li>
+                    <li>Las tareas se mostrarán en la tabla con un número correlativo</li>
+                    <li>Usa los botones de la columna "Acciones" para gestionar cada tarea</li>
+                    <li>Las tareas completadas aparecen en verde como la hierba de Minecraft</li>
+                </ul>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Parcial III</p>
+        </footer>
+    </div>
+    
+</body>
+</html>
